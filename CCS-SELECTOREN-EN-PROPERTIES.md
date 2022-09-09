@@ -1,4 +1,4 @@
-Na vorige keer de schetsen te hebben gemaakt hebben wij hiervan een uitgekozen om uit te werken. Zie afbeelding hieronder voor mijn keuze:
+Na vorige keer de schetsen te hebben gemaakt hebben wij hiervan een uitgekozen om uit te werken. Zie keuze:
 
 ![Schetsen-2](https://user-images.githubusercontent.com/112856412/189337457-7c287d01-8cd5-4bf1-8323-f85697490cd1.jpg)
 
