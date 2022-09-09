@@ -1,11 +1,11 @@
-Na vorige keer de schetsen te hebben gemaakt hebben wij hiervan een uitgekozen om uit te werken. Zie keuze:
+Na vorige keer de schetsen te hebben gemaakt hebben wij hiervan een uitgekozen om uit te werken. 
+Hiermee ben ik aan de slag gegaan en heb hiervoor de nodige css gebruikt. Zie mijn keuze:
 
 ![Schetsen-2](https://user-images.githubusercontent.com/112856412/189337457-7c287d01-8cd5-4bf1-8323-f85697490cd1.jpg)
 
 
-Hiermee ben ik aan de slag gegaan en heb hiervoor de nodige css gebruikt.
 
-**CSS SELECTOREN**
+👾**CSS SELECTOREN**👾
 
 Naast de standaard CCS selector als .classnaamhier die ik natuurlijk veel gebruikt heb om mijn html vorm te geven.
 Heb ik ook intressanteren selectors gebruikt als: ::-webkit-scrollbar
@@ -14,7 +14,7 @@ Dit heb ik gedaan omdat mijn viste kaartje vormgegeven is een een "iPad frame" d
 
 Verder zij ook de nodige @Keyframes gebruikt voor de Fluid CSS Gradient achtergrond. Statisch is ook zo saai.
 
-**CSS PROPERTIES**
+👾**CSS PROPERTIES**👾
 
 Mijn design bevat ook enkelen overlappende elementen. Dit is mede mogelijk gemaakt door de "z-index"
 
